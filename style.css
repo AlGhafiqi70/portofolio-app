@@ -1,0 +1,204 @@
+body {
+  background-color: rgb(17, 17, 17);
+  color: rgb(189, 69, 8);
+  font-family: Lato, sans-serif;;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: rgb(17, 17, 17);
+}
+
+#btn_hubungi_saya {
+  background-color: rgb(189, 69, 8);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  display: block;
+  width: 100%;
+  max-width: 250%;
+  margin: 20px auto;
+  transition: background-color 0.3s;
+}
+#btn_hubungi_saya:hover {
+  background-color: rgb(255, 255, 255);
+  color: black;
+  transform: scale(1.02);
+}
+
+/* --- Gaya Dasar Navigasi --- */
+nav {
+  background-color: rgb(17, 17, 17);
+  padding: 15px;
+  display: flex;
+  justify-content: flex-end; /* Mendorong menu ke kanan */
+  align-items: center;
+}
+
+.nav-menu {
+  display: flex; /* Membuat item menu berjajar horizontal */
+  list-style: none; /* Menghilangkan titik/bullet */
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu li a {
+  color: rgb(189, 69, 8);
+  text-decoration: none;
+  padding: 10px 15px;
+  font-family: sans-serif;
+  transition: background-color 0.3s;
+}
+
+.nav-menu li a:hover {
+  background-color: #555;
+  border-radius: 5px;
+}
+
+/* Tombol Hamburger disembunyikan di desktop */
+.menu-toggle {
+  display: none;
+}
+
+/* --- Media Query untuk Tampilan Responsif (Mobile) --- */
+/* Aturan ini berlaku jika lebar layar 768px atau kurang */
+@media (max-width: 768px) {
+    /* 1. Sembunyikan menu utama */
+  .nav-menu {
+    display: none; /* Sembunyikan daftar menu */
+    /* Ubah tata letak menjadi vertikal saat aktif */
+    flex-direction: column;
+    width: 100%;
+    position: absolute;
+    top: 60px; /* Sesuaikan dengan tinggi nav */
+    left: 0;
+    background-color: black;
+    padding: 10px 0;
+  }
+  
+  /* Kelas 'active' ini akan ditambahkan oleh JavaScript saat hamburger diklik */
+  .nav-menu.active {
+    display: flex; /* Tampilkan kembali menu */
+  }
+
+  .nav-menu li {
+    text-align: center;
+    width: 100%;
+  }
+
+  /* 2. Tampilkan tombol hamburger */
+  .menu-toggle {
+    display: flex; /* Tampilkan tombol */
+    flex-direction: column;
+    justify-content: space-around;
+    width: 30px;
+    height: 25px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .menu-toggle span {
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    border-radius: 5px;
+  }
+}
+
+ul img {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+img {
+  border-radius: 100%;
+}
+
+#foto {
+  width: 75vw;
+  max-width: 400px;
+  aspect-ratio: 1/1;
+  margin: 50px auto 0;
+  background-color: rgb(189, 69, 8);
+  border-radius: 100%;
+  box-shadow: inset 0 0 10px rgba(47, 46, 46, 0.5);
+  overflow: hidden;
+}
+
+#foto img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 60vh;
+}
+main div{
+  text-align: center;
+  padding-bottom: 20px;
+}
+
+#hi {
+  font-size: 20px;
+  margin: 0;
+  color: gray;
+  padding-bottom: 5px;
+}
+#name {
+  font-size: 30px;
+  margin: 0;
+  color: darkgrey;
+  padding-bottom: 30px;
+}
+
+#judul {
+  font-size: 55px;
+  margin: 0;
+  padding-bottom: 20px;
+}
+
+.grup_btn {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.grup_btn .btn {
+  background-color: rgb(189, 69, 8);
+  padding: 12px 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  flex-grow: 1;
+  max-width: 150px;
+  color: white;
+  transition: background-color 0.3s, transform 0.3s;
+}
+.grup_btn .btn:hover {
+  background-color: rgb(255, 255, 255);
+  color: black;
+  transform: scale(1.02);
+}
+
+footer {
+  margin-top: auto;
+  display: center;
+  text-align: center;
+  padding: 20px;
+  background-color: rgb(17, 17, 17);
+  color: gray;
+}
